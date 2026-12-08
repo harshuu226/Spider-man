@@ -23,7 +23,7 @@ A creative Spider-Man artwork generator built using **HTML, CSS, and JavaScript*
 1. Clone this repository:
 
    ```bash
-   git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
+   git clone https://github.com/harshuu226/Spider-man.git
    ```
 
 2. Open the project folder.
